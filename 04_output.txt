@@ -1,0 +1,37 @@
+--- Searching for Grid ---
+Found 5 grids.
+
+Grid 0 Structure:
+  Classes: ['small-multiples-grid-body']
+  Direct role='row' count: 1
+  Deep role='row' count: 1
+  Text Sample: Dashboard Atualizado em:06/01/2026 02:31
+  Header count: 0
+
+Grid 1 Structure:
+  Classes: ['small-multiples-grid-footer']
+  Direct role='row' count: 0
+  Deep role='row' count: 0
+  Text Sample: 
+  Header count: 0
+
+Grid 2 Structure:
+  Classes: ['interactive-grid', 'innerContainer']
+  Direct role='row' count: 26
+  Deep role='row' count: 26
+  Text Sample:  Seleção de LinhaID Link Data Ocorrência UnidadePreenchimento Unidade Horário Local Envolvido Nome Colaborador Próprio Tipo Evento Houve Impacto Ambiental?   Selecionar Linha464975005/01/2026INT - MAN
+  Header count: 12
+
+Grid 3 Structure:
+  Classes: ['small-multiples-grid-body']
+  Direct role='row' count: 7
+  Deep role='row' count: 7
+  Text Sample: HomePainel de OcorrênciaAnálise CríticaPlanos de AçãoTaxasEfetivo, HHT e KMRegistros
+  Header count: 0
+
+Grid 4 Structure:
+  Classes: ['small-multiples-grid-footer']
+  Direct role='row' count: 0
+  Deep role='row' count: 0
+  Text Sample: 
+  Header count: 0
